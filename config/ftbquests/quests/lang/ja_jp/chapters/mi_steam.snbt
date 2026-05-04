@@ -1,0 +1,85 @@
+{
+	quest.088CA7B6D4899846.quest_desc: ["&#65C2A6Packer&r は、&#53E67Bダブルインゴット&r、&#53E67Bブレード&r、&#53E67Bケーブル&r を作るために使います。この機械には他にも多くの用途がありますが、まずはこれらが主な使い道になります。"]
+	quest.0DAF5D42694EA8C9.quest_desc: [
+		"&#6E6D6D&nForge Hammer&r は旅の始まりです。鉱石から&#B53A3Aより多くの成果物&rを得たり、今後のクラフトに必要な&#DBD25A部品&rを作ったりと、多くの用途があります。"
+		""
+		"クラフトした &7ハンマー&r はレシピに必須ではありませんが、クラフトする&#DBD25A部品&rの出力を良くしてくれます。"
+	]
+	quest.0DAF5D42694EA8C9.title: "&#949494Forge Hammer"
+	quest.1036837C9AD3F301.quest_desc: ["&#6E6D6DForge Hammer&r を使うと、&#FFAC3B銅インゴット&r や鉱石形態を簡単に粉砕してダストにできます。"]
+	quest.12F9705ACB8FB300.quest_desc: [
+		"&#EDD653&nCutting Machine&r を使うと、多くのクラフトができるようになります。重要なのはボルトです。"
+		""
+		"&#EDD653&nCutting machine&r は &#E3993D潤滑油&r で動作し、これは &#EDD653&nMixer&r を使って入手できます。"
+	]
+	quest.12FB3990CA1653A4.quest_desc: [
+		"&#DBA15ASteam Drill&r は、序盤の採掘で頼れる相棒になります。&53x3&r の範囲を採掘でき、&#EEF768切り替え可能なシルクタッチ&rも備えています。"
+		""
+		"&53x3&r 採掘は、デフォルトで &7'Y'&r に設定されているキー割り当て \"Toggle 3x3 Mining\" を押すと切り替えられます。"
+		""
+		"&#EEF768シルクタッチ&r は、Steam Drill を&7スニークしながら右クリック&rすると切り替えられます。"
+		""
+		"&#DBA15ASteam Drill&r に補給するには、インベントリ内の &6燃料&r にドリルを重ねて &7右クリック&rします。&9水&r はワールド内で &7右クリック&rするか、水バケツを持ち歩いて補給できます。"
+	]
+	quest.1C9D3FC67D58AC02.quest_desc: ["&#EDD653&nMixer&r を使うと、アイテムと液体を組み合わせられます。アイテムを染色したり、複製したりすることにも使えます。"]
+	quest.1E4E462928F2A71C.quest_desc: [
+		"&7&nCoke Oven&r は、&#787777石炭&r を &#696464コークス&r に変換するために使います。&#696464コークス&r は燃料として &#787777石炭&r の4倍効率的です。"
+		""
+		"オフハンドまたはメインハンドに &#D1D15Eレンチ&r を持つと、マルチブロックをプレビューできます。&#B4D95Dハッチ&r を手に持つと、配置可能な位置が表示されます。"
+		""
+		"&7&nCoke Oven&r は、主にレンガで構成された中空のマルチブロックです。"
+	]
+	quest.21A4FE1741E4E78C.quest_desc: [
+		"&#65C2A6Quarry&r は資源を生成するマルチブロックです。動作には &aドリル&r と &7蒸気&r が必要です。"
+		""
+		"1回動作するたびに &aドリル&r を消費する可能性があります。より良い &aドリル&r ほど、より良い資源を得られます。"
+		""
+		"Steam Quarry が使えるのは &#DEA14B銅&r と &#DE9531ブロンズドリル&r だけです。また、&#8A5C1E土&r を使って石材を生成することもできます。"
+	]
+	quest.21A4FE1741E4E78C.quest_subtitle: "無限資源"
+	quest.23708582B1064C9D.quest_desc: ["&#46DBBB回路&r を機能させるには、これらの基本的な部品がいくつか必要です。これらの一部を自動化しておくと、今後役に立ちます。"]
+	quest.23708582B1064C9D.title: "静電容量と抵抗"
+	quest.24285F25F9563B02.quest_desc: ["&#467FDB&nアナログ回路&r、ああ！ついに作れましたね。普通なら他の人はあなたの半分くらいの時間で済ませていますが、そこは責めないでおきます..."]
+	quest.24285F25F9563B02.quest_subtitle: "電子工学の基礎"
+	quest.253822C64BBBB1EB.quest_desc: ["&#6E6D6DForge Hammer&r を使うと、&#9AD5ED錫インゴット&r や鉱石形態を簡単に粉砕してダストにできます。"]
+	quest.357DDE894EB512F7.quest_desc: ["&#65C2A6Wiremill&r は、ちょうどよい力をかけて &#53E67Bワイヤー&r を作れます。ビリッときますね！！"]
+	quest.3AA4D1B60E4E71A5.quest_desc: ["すべての &cマルチブロック&r は、組み込まれた &eハッチ&r によって定義されます。&cマルチブロック&r 内の &eハッチ&r をアップグレードすると、機械全体がアップグレードされます。"]
+	quest.41877F44CD3D1EDB.quest_desc: ["&#E3BC19Bronze Furnace&r は通常のかまどと同じように動作します。大きな違いは蒸気で動き、速度が2倍であることです。"]
+	quest.458BFDB636F8B495.quest_desc: ["コークスダストと鉄を組み合わせると、未焼成の鋼鉄ダストが得られます。Steam Blast Furnace で焼くと、今後の進行に必要な鋼鉄インゴットが得られます。"]
+	quest.478C1AF86610A8B7.quest_desc: ["&#EDD653&nCompressor&r は、&#53EDAAプレート&r、&#53EDAA曲面プレート&r、&#53EDAAリング&r を作るために使います。"]
+	quest.48F77A0BE1F33B29.quest_desc: ["新しく作った &#65C2A6Wiremill&r を使えば、&#53E67Bワイヤー&r と &#53E67B細いワイヤー&r を作れるようになり、電気へ進めます。"]
+	quest.48F77A0BE1F33B29.title: "Dire Wire"
+	quest.4E69C6ABFE467C25.quest_desc: ["&#65C2A6Alloy Smelter&r は &#3187C4Extended Industrialization&r の機械です。&#4C4BDEMixer&r と &#954BDEかまど&r の作業を1台にまとめるため、作業の手間を減らせます。"]
+	quest.55C6BBC996B51838.quest_desc: [
+		"&#ED9553Bronze Boiler&r は &9水&r を蒸気に変換します。蒸気は、&7&n蒸気時代&r の機械を動かす燃料として機能します。"
+		""
+		"使うには、&9水&r と任意の &#ED5353かまど燃料&r を供給してください。これにより機械の温度が上がり、最高温度では同時に4台の機械を扱えるようになります。"
+	]
+	quest.55C6BBC996B51838.quest_subtitle: "水を沸かす"
+	quest.589DFDB8FB7211AA.quest_desc: ["&#C1DB46&n電気時代&r へ進むための &7ラバー&r の生産は単純です。できるだけ早く自動化すれば、思っている以上に先へ進めます。"]
+	quest.589DFDB8FB7211AA.title: "ラバーと回路基板"
+	quest.5CCF92238B23EDC9.quest_desc: [
+		"&#A0DE45&nModern Industrialization&r は、性質としては &#D93D3DIC2&r や &#D93D3DGregTech&r に似た MOD ですが、この2つの MOD とは違う形で進める必要があります。"
+		""
+		"これらのクエストを通して、&#E8C843AllTheMods Star&r、さらに後の &#43E898Infinity Armor&r に必要な部品作りを案内します。"
+	]
+	quest.5CCF92238B23EDC9.quest_subtitle: "読んでおくと役に立ちます"
+	quest.5CCF92238B23EDC9.title: "&#A0DE45Modern Industrialization へようこそ"
+	quest.5E191081662C2F1A.quest_desc: ["&#6E6D6DForge Hammer&r は、&#A0DE45Modern Industrialization&r の村人用の作業場ブロックとして機能します。この村人は、幅広い便利な取引を提供してくれます。"]
+	quest.68EAB0248989FC97.quest_desc: [
+		"&#EDD653&nSteam Blast Furnace&r は、新たな進行の地平を開きます。今後の取り組みで重要なマルチブロックになります。"
+		""
+		"このマルチブロックでは &7鋼鉄インゴット&r を作れるだけでなく、&#696E60未精製の合成油&r を &#494D43合成油&r に処理できます。これは後で &#36472Aラバー&r などに使います。"
+	]
+	quest.7282DCB1547CEB63.quest_desc: ["&#ED9553ブロンズ&r は &7&n蒸気時代&r の土台になります。このダストを焼くと、今後使う &#ED9553ブロンズインゴット&r が得られます。"]
+	quest.7282DCB1547CEB63.title: "&#EDD653ブロンズ"
+	quest.7A873E48E38B5C0E.quest_desc: ["鋼鉄の機械はブロンズの機械の2倍の蒸気を消費しますが、その分速度も2倍になります。"]
+	quest.7D220876E8FF7AED.quest_desc: [
+		"&#65C2A6Unpacker&r には、&#53E67Bブロックをインゴットに戻す&rことから、機械の&#53E67B部品をリサイクルする&rことまで、多くの用途があります。"
+		""
+		"&oこれを使えば、シリコンインゴットもより簡単に入手できます。&r"
+	]
+	task.198A217D6A4C951C.title: "村人の取引"
+	task.31BE41B971794377.title: "鋼鉄時代"
+	task.45C5CAC94406DF41.title: "マルチブロックレベル"
+}
