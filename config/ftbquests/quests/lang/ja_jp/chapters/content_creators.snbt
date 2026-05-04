@@ -1,0 +1,23 @@
+{
+	quest.0709CE22181A74BB.quest_desc: ["3人目の相手は &a&lMitinho Player&r です。\\nスキンの背中にある &aエメラルド&r を探してください。見つける手がかりになります。\\n\\nちなみに、コンテンツクリエイター全員の第一言語が英語とは限りません！本当です。&6&lATM&r は言語の壁を越えて広がっています！"]
+	quest.0709CE22181A74BB.title: "&a&lMitinho Player"
+	quest.13EB9A996928ED60.quest_desc: ["最後を飾るのはもちろん &5&lNofaxu&r です！\\nもし倒せたら、1. 自分をほめてあげてください。YouTube 登録者100万人超えの相手に勝ったのですから！ そして 2. &4&oシリーズ&r を完走したことになります。\\n\\nでも、&l&cAll&7The&fMons&r でお気に入りのクリエイターたちを容赦なく打ち負かして、後悔や罪悪感が出てきたなら... 彼らはあなたが大好きなゲームをもっと理解し、楽しめるよう長年助けてくれた人たちです。彼らのチャンネルをチェックして、少し埋め合わせしましょう！"]
+	quest.13EB9A996928ED60.title: "&l&5Nofaxu"
+	quest.261E8EE0C7E7E2F0.quest_desc: ["&c&lDanrique&r！テーマに合ったスキンで来てくれた唯一の人です！\\n\\n&cポケモン&rバトルでこちらを倒してきそうな姿のコンテンツクリエイターを探してください... そして代わりにこちらが倒しましょう！"]
+	quest.261E8EE0C7E7E2F0.title: "&c&lDanrique"
+	quest.273605A191309522.quest_desc: ["&a&lMinitho Player&r の次は &lPilpoh&r です。\\n\\n彼の場合、&4Trainer Spawner&r で召喚するのに &6Allthemodium Ingot&r ではなく、実は白色のコンクリートを使います。\\n\\n彼のことですから、&l&cAll&7The&fMons&r をプレイするシリーズを作るでしょう... ということは、最終的に自分自身と戦うことになるのでしょうか？それは... 変な感じです。"]
+	quest.273605A191309522.title: "&lPilpoh"
+	quest.31749B21AD674C5F.quest_desc: ["次は &6&lVirtuositas&r です！\\n\\n彼は &6&lCreate&r Mod と &c&lCobble&fmon&r を使うことで知られています！&c&lAll&7The&fMons&r にはどちらも入っていますが、ここは &c&lCobble&fmon&r で倒すことに集中しましょう。\\n\\n&6&lCreate&r バトルなら負ける気がします... それが何を意味するのかはともかく。"]
+	quest.31749B21AD674C5F.title: "&6&lVirtuositas"
+	quest.349E8C0C3F9CC99B.quest_desc: ["まずは女性から、ということで！\\n\\n最初に倒す必要があるストリーマーは &d&lPrincessStellar&r です！\\n\\n彼女はクエストを含め、&6&lATM&r でとても大きく貢献しています！これをブラジルポルトガル語で読んでいるなら、彼女に感謝してください！"]
+	quest.349E8C0C3F9CC99B.title: "&l&dPrincessStellar"
+	quest.4E921DD32E1C4ABA.quest_desc: ["次の相手は &7&lJoeychin01&r です！\\n\\n&7&lJoey&r はチャンネルを持っていませんが、私たちのモッドパックにとても貢献しています！\\n\\nまあ、それもコンテンツですし、彼が作っているものです。だからコンテンツクリエイターとして数えています。"]
+	quest.4E921DD32E1C4ABA.title: "&l&7Joeychin01"
+	quest.507635FE52E22D7D.quest_desc: ["&cポケモン&rテーマのスキンから Steve スキンの人へ。&3&lDirewolf20&r です！\\n\\n長年 MOD を作り、プレイしていることで知られています。これからは、あなたに負けたことでも知られるでしょう！\\n\\nここでは &3&lJust Dire Things&r も助けにはなりませんよ、&3&lDirewolf&r！"]
+	quest.507635FE52E22D7D.title: "&3&lDirewolf20"
+	quest.5AF01BC5631ED1BD.quest_desc: ["このクエストは AllTheMods モッドパックで使用するため、&6AllTheMods Staff&r または &2コミュニティコントリビューター&r によって作成されました。\\n\\nすべての &6AllTheMods&r パックは &eAll Rights Reserved&r ライセンスのため、明示的な許可なく &6AllTheMods Team&r がリリースしていない公開パックでこのクエストを使用することはできません。\\n\\nこのクエストは意図的に非表示になっています。これが見えている場合は編集モードです。"]
+	quest.7AB52F600829F468.quest_desc: ["有名な &2&lMinecraft&r ストリーマーの次もまた有名なストリーマーです。今度は &b&lChosen Architect&r と対決しましょう。\\n\\n彼の動画やモッドパックへの愛着や懐かしさに負けて、倒す手を止めないでください。\\n\\n愛より &cポケモン&r が先です。そろそろ分かっているはずです！"]
+	quest.7AB52F600829F468.title: "&b&lChosen Architect"
+	task.18E4A63F487E8C88.title: "AllRightsReserved"
+	task.4F74717D8C29890A.title: "AllRightsReserved"
+}

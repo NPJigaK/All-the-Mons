@@ -1,0 +1,56 @@
+{
+	quest.1B09DCB8AC3A420A.quest_desc: ["&7かわらずのいし&r を持たせた &ePatrickyu&r と &3メタモン&r を繁殖させて、&ePatrickyu Egg&r を入手しましょう。"]
+	quest.1B09DCB8AC3A420A.quest_subtitle: ""
+	quest.1B09DCB8AC3A420A.title: ""
+	quest.279FADB5CBA260D7.quest_desc: [
+		"&d地域別 Pika Star&r をクラフトするには、次の準備が必要です:"
+		""
+		"- &e祭壇のレシピを確認&rして、必要な &bブロック配置&rをプレビューします。"
+		"- 同じ &6地域&r の &a6匹のポケモン&rを &5祭壇&r の近くに出します。"
+		"  - &7例: &6カントー&r"
+		"  - &bケーシィ&r, &bコラッタ&r, &bヒトカゲ&r, &bピカチュウ&r, &bベトベター&r, &bヒトデマン&r "
+		"- &e展示ケース&r に任意の &dメガストーン&r を入れます。"
+		"- &a4つの古代のモンスターボールを捧げます&r"
+		"- &cUnbound Pika Star を捧げて&r、&d儀式&rを開始します。"
+		""
+		"&o次のページで例を確認できます&r"
+		"{@pagebreak}"
+		"{image:atm:textures/questpics/allthemons/regional_pika_star_ritual.png width:504 height:284 align:center}"
+	]
+	quest.2DBB88E1C147F496.quest_desc: [
+			"最初の &dPika Star&r をクラフトするには、&d星形&r（&6Patrick&r や &6ATM Stars&r と比べて上下逆）に並べた &e55個の &bCreate の Mechanical Crafter&r が必要です。"
+		""
+		"&5祭壇&r を地面に設置し、&dPika Star&r のレシピを確認して、中央のアイテム - &6Imbued Egg&r をクリックします。レシピ左下のブロックをクリックすると、クラフターを並べるべき &b配置&r を確認できます。"
+		"&6クリックするとプレビューできます。&r"
+		""
+		"すべて設置したら、&c卵以外&rの必要アイテムをすべて入れ、クラフターが稼働していることを確認してください。"
+		""
+		"&6Imbued Egg&r レシピの供物を用意し、それらを &a祭壇に捧げ&r、最後に &ePatrickyu Egg&r を祭壇に使用します。"
+		""
+		"&o次のページで例を確認できます"
+		"{@pagebreak}"
+		"{image:atm:textures/questpics/allthemons/pika_star_ritual.png width:200 height:200 align:center}"
+	]
+	quest.2DBB88E1C147F496.title: "Unbound Pika Star"
+	quest.3B7A4929A1FCFFC6.quest_desc: [
+		"&5祭壇&r の JEI レシピの読み方:"
+		""
+		"&e中央&r: &5祭壇&r 本体"
+		""
+		"&e祭壇周辺&r: &d儀式&rを開始するために必要な &a供物&rです。祭壇に使用して入れる &bアイテム&r、または祭壇の近くにいる必要がある &cエンティティ&rの場合があります。"
+		""
+		"&e開始アイテム（祭壇の上）&r: &d儀式&rを開始するための &6キーアイテム&rです。他の準備が整ったら祭壇に使用する必要があります。"
+		""
+		"&e左上のネザースターアイコン&r: &d儀式&rを開始するための &d条件&rです。"
+		""
+		"&e左下のストラクチャーブロック&r: レシピで &bブロック配置&rの一致が必要な場合、ここをクリックするとワールド内でプレビューできます。"
+		""
+		"{image:atm:textures/questpics/allthemons/ritual_recipe.png width:181 height:160 align:center}"
+	]
+	quest.64CC314ECC49B92A.quest_desc: ["すべての &c地域別 &ePika Star を入手しましょう。"]
+	quest.6B4196A8DC3235D5.quest_desc: ["&aすべての進行&rを各 &c地域別 &ePika Star で完了しましょう。"]
+	task.0C959B11B37F53C6.title: "祭壇の使い方"
+	task.37F598DD9EEE414F.title: "Create の紙やすり"
+	task.53851DD297E86E63.title: "地域別 Pika Star"
+	task.7ED7D21BBF1C5F3F.title: "Mega Showdown のメガストーン"
+}

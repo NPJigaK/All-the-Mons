@@ -1,0 +1,13 @@
+{
+	quest.0AE83A6CC21F96D4.quest_desc: ["&#3127F5シンギュラリティ&r を電気分解すると &#DA27F5UU Matter&r を作れます。この工程では、&#3127F5シンギュラリティ&r は &n&a消費されません&r。"]
+	quest.1E22A0D5F4B2EB0D.quest_subtitle: "アルゴンをヘリウムで冷却"
+	quest.27826D74ADC73556.quest_desc: ["&#E3CE54Kanthal EBF&r で &#ED8C61銅ダスト&r を &#90F0E7酸素&r と一緒に加熱すると、&#E87848熱した焼きなまし銅インゴット&r が得られます。これを &#4CBBD9Vacuum Freezer&r で冷却すると &#E87848焼きなまし銅インゴット&r になり、そのインゴットを粉砕すると &#E87848焼きなまし銅ダスト&r が得られます。"]
+	quest.3AB0822F02350DA3.quest_subtitle: "無限ダメージ"
+	quest.3B99290BE63F2968.quest_subtitle: "カーボンダストの圧縮"
+	quest.4F780343E3FFA43E.quest_subtitle: "これで終わりです"
+	quest.53C167AF34694F8F.quest_desc: ["&#40B36Aイットリウム&r、&#DBA146焼きなまし銅&r、&#33CC3Aネオジム&r、&#D6D290イリジウム&r のダストを混合すると、&#5EDEE0超伝導ダスト&r を作れます。これは &#E3CE54Kanthal EBF&r で加熱し、&#4CBBD9Vacuum Freezer&r で冷却できます。"]
+	quest.53C167AF34694F8F.quest_subtitle: "超伝導"
+	quest.54C852CA6E056589.quest_subtitle: "原子力電池"
+	quest.732DA855AFF62907.quest_desc: ["&8石炭&r を遠心分離すると &7カーボンダスト&r を作れます。"]
+	task.121A74E938A0320C.title: "UU Matter"
+}
